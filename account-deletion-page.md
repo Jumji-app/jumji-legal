@@ -39,6 +39,7 @@ lang: th
 - deck ทั้งหมดในคลังของคุณ
 - ประวัติและผลการทบทวนทั้งหมด
 - จำนวนครั้งที่แปลของบัญชี
+- ความคิดเห็นและรายงานคำแปลที่บัญชีนี้ส่ง (รวมอีเมลที่เก็บไว้ตอบกลับ ถ้ามี)
 
 ข้อมูลเหล่านี้ถูกลบจากฐานข้อมูลทันทีและกู้คืนไม่ได้ ตอนนี้ระบบไม่ได้ทำสำเนาสำรองฐานข้อมูลอัตโนมัติ
 
@@ -95,6 +96,7 @@ We will reply to confirm the request is yours, then delete the account and let y
 - All decks in your library
 - All review history and results
 - Your account's translation counts
+- Feedback and translation reports sent from this account (including the reply email, if any)
 
 This data is removed from the database immediately and cannot be recovered. We currently do not make automatic database backups.
 

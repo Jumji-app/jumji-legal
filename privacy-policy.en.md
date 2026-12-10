@@ -56,6 +56,11 @@ If the Thai and English versions differ, the Thai version applies.
 - **How many times you translate each day**, used to limit translation to 50 times per person per day and to
   prevent abuse.
 
+- **Before your first translation, the app asks for your consent.** It explains that the text you type is sent to
+  DeepSeek, and you must tap **ยอมรับ (Accept)** first. Until you accept, the app sends nothing for translation, but
+  you can still review cards and browse your library. Your answer is remembered on your phone, and you can withdraw
+  consent on the app's **ความเป็นส่วนตัว (Privacy)** page (the app will then ask again before the next translation).
+
 Where this text goes is explained in section 4.
 
 ### 1.4 Data that stays on your phone
@@ -67,6 +72,10 @@ The following is stored on your phone only and is not sent to us:
 - Sign-in session data, stored encrypted, with the key kept in Android's secure storage.
 - **Read-aloud** uses your phone's text-to-speech system. The app does not send words to our server to
   pronounce them. (The maker of the text-to-speech engine on your phone may have its own policy.)
+- Your answer to the consent request before translating (whether you accepted, and when).
+- Feedback or translation reports you send while offline wait on your phone until they can be sent (up to 14 days),
+  and are then sent to us as described in section 1.6. If you sign out, switch accounts or delete your account first,
+  anything still waiting is discarded.
 
 ### 1.5 What we do not collect
 
@@ -74,6 +83,25 @@ The following is stored on your phone only and is not sent to us:
 - No access to location, contacts, camera, microphone, photos or files.
 - No phone number, postal address or financial information.
 - The app does not read your clipboard. It only writes to it when you copy your account ID yourself.
+
+### 1.6 Feedback and translation reports
+
+You can send feedback from **ตั้งค่า → ส่งความคิดเห็น (Settings → Send feedback)**, and report a wrong or
+inappropriate translation with the **รายงานคำแปลนี้ (Report this translation)** button under a result. When you
+send one, we store:
+
+- **What you write** (up to 1,000 characters) and **the topic or reason you pick**.
+- **Translation reports:** the text you translated (up to 500 characters), the result you saw when you reported it,
+  and the translation direction, plus the app and operating-system version.
+- **Feedback:** the app version, operating system and version, device model (Android) and device language,
+  **only if the "attach app version and device model" switch is on**. No device name or device ID.
+- **Your Google account email**, only if you use a Google account and turn on "let the team reply by email", so we
+  can reply. Guest accounts do not have this option.
+- **Your account ID** and **the time** you sent it.
+
+We do not store your IP address with these messages. The Jumji team reads them, uses them only to fix translations
+and improve the app, and does not share them with anyone. You can send up to 10 messages per account per day.
+**Do not include personal information** such as ID card numbers, addresses or passwords.
 
 ## 2. How we use data
 
@@ -83,16 +111,20 @@ The following is stored on your phone only and is not sent to us:
 | Account management: signing in, returning to your account, deleting it | Account ID, Google account data, sign-in records |
 | Security and abuse prevention: translation limits, limiting rapid account creation from one place | Account ID, account creation time, translation counts, IP address |
 | Fixing technical problems | System logs (section 6) |
+| Fixing translations, answering questions and improving the app | Feedback and translation reports (section 1.6) |
 
 We do not use your data for advertising, do not build marketing profiles, and do not sell data to anyone.
 
 **Legal basis (Thailand's Personal Data Protection Act B.E. 2562)**
 - Providing the service you asked for (contract), for data needed to run the app.
-- Legitimate interests, for security, abuse prevention and fixing technical problems.
+- Legitimate interests, for security, abuse prevention, fixing technical problems, and using feedback or
+  translation reports you choose to send us to fix translations and improve the app.
+- Consent, for sending the text you translate to DeepSeek abroad (asked before your first translation and can be
+  withdrawn in the app; withdrawing does not affect text already sent).
 
 ## 3. Where data is stored
 
-Account data and the data in sections 1.1–1.3 are stored with **Supabase** in its **Singapore** data centre.
+Account data and the data in sections 1.1–1.3 and 1.6 are stored with **Supabase** in its **Singapore** data centre.
 Supabase stores and processes the data for us under Supabase's terms.
 All traffic between the app and the server uses encrypted connections (HTTPS), and the database only lets
 each account read and change its own data.
@@ -103,7 +135,7 @@ We do not sell or give your data to others, except the service providers the app
 
 | Provider | What it receives | Why | Location |
 |---|---|---|---|
-| **Supabase** | All data in sections 1.1–1.3 | Data storage, sign-in, app server | Singapore |
+| **Supabase** | All data in sections 1.1–1.3 and 1.6 | Data storage, sign-in, app server | Singapore |
 | **DeepSeek** | Text you translate, words you tap with the sentence around them, and card data when you ask for an example sentence (section 1.3) | Translations, meanings and example sentences | People's Republic of China |
 | **Google** | What Google receives when you sign in with Google | Identity check (only if you choose Google) | Under Google's policy |
 
@@ -137,6 +169,7 @@ anything that identifies you to DeepSeek.
 |---|---|
 | Account, cards, decks, review history, translation counts, Google account data, sign-in records | Until you delete that card or your account |
 | Sentences you translate | Not stored on our server; discarded after use (for DeepSeek, see section 4) |
+| Feedback and translation reports (section 1.6), including translated text attached to a report | 12 months or until you delete your account, whichever comes first |
 | Single-word and short-phrase translations in the shared store | No fixed expiry; the least-used words are removed first when the store is full; not linked to any account |
 | System logs (for example time, IP address, device type, request result) | Kept by Supabase for about 1 day, then deleted automatically |
 | Overall statistics (for example total translations per day or per hour) | Contain nothing that identifies a person; deleted automatically after about 90 days to 13 months |
@@ -157,8 +190,8 @@ anything that identifies you to DeepSeek.
 2. Scroll to **บัญชี (Account)** and tap **ลบบัญชีและข้อมูลทั้งหมด (Delete account and all data)**.
 3. Review what will be deleted, tap **ไปต่อ (Continue)**, then **ลบถาวร (Delete permanently)**.
 
-Your account (including the Google link), cards, decks, review history and translation counts are deleted from
-the database immediately and cannot be recovered. The app then starts again with a new, empty guest account.
+Your account (including the Google link), cards, decks, review history, translation counts, and the feedback and
+translation reports sent from this account are deleted from the database immediately and cannot be recovered. The app then starts again with a new, empty guest account.
 
 (The app's menus are currently in Thai only. English names in brackets are translations.)
 
@@ -230,14 +263,6 @@ main policy and update the effective date.
   purchase records under Google's policy.
 - If a purchase event arrives after you deleted your account, it is kept without any link to an account (product,
   price, currency and reason only).
-
-### Addendum B · Feedback and translation reports (not active)
-
-- You will be able to send feedback, or report a wrong or inappropriate translation, from inside the app.
-- What we store: **what you write, the reason you pick, the reported translation (source text and result),
-  your account ID, and the time.**
-- Used only to fix translations and improve the app.
-- Kept for 12 months or until you delete your account, whichever comes first.
 
 ### Addendum C · Human check (CAPTCHA) (not active)
 
