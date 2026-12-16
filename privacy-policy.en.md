@@ -153,6 +153,7 @@ We do not sell or give your data to others, except the service providers the app
 | **DeepSeek** | Text you translate, words you tap with the sentence around them, card data when you ask for an example sentence, and words you open in Advanced that have no tips in the shared store yet (section 1.3) | Translations, meanings, example sentences and word usage tips | People's Republic of China |
 | **Google** | What Google receives when you sign in with Google | Identity check (only if you choose Google) | Under Google's policy |
 | **Apple** | What Apple receives when you sign in with Apple, and the Apple confirmation code our server sends back when you delete your account | Identity check (only if you choose Apple on iPhone), and disconnecting Jumji from your Apple ID when you delete your account | Under Apple's policy |
+| **RevenueCat** | Your Jumji account ID and Jumji Plus purchase information from the App Store or Google Play (Addendum A) | Checking Jumji Plus subscription status (only if you subscribe) | United States |
 
 ### About DeepSeek
 
@@ -178,7 +179,8 @@ request to DeepSeek.
 ## 5. International transfers
 
 Your data is stored in **Singapore** (Supabase), and text you translate is processed in the
-**People's Republic of China** (DeepSeek). Both are outside Thailand and may not offer the same level of data
+**People's Republic of China** (DeepSeek). If you subscribe to Jumji Plus, purchase information is also processed in
+the **United States** (RevenueCat, Addendum A). All are outside Thailand and may not offer the same level of data
 protection as Thailand. We send only what is needed to provide the service you asked for, and we do not send
 anything that identifies you to DeepSeek.
 
@@ -270,27 +272,39 @@ ATK's Project · atk.project.dev@gmail.com
 
 ---
 
+## Addendum A · Jumji Plus and in-app purchases
+
+
+**This part applies to the iPhone app from its first App Store version**, and to the Android app once Jumji Plus goes on sale in Google Play.
+
+- Jumji Plus is a paid subscription that **renews automatically** (monthly or yearly).
+  **Only accounts signed in with Google or Apple can buy it**, so the subscription belongs to your account and works on
+  every device where you sign in with the same account. Guest accounts cannot buy it.
+- **All payments go through the App Store (on iPhone) or Google Play (on Android).**
+  We never see or store your card number or payment details. Prices, billing, renewal, cancellation and refunds follow
+  that store's terms.
+- We use **RevenueCat, Inc.** (a company in the United States) to check your subscription status with the store.
+  RevenueCat receives your **Jumji account ID** and purchase information from the store, such as the product and plan,
+  purchase date, expiry date, price and currency, the country of your store account, and renewal status.
+  RevenueCat does not receive your name, email or vocabulary cards from us.
+- Our server stores your **membership status** (plan, store, expiry, whether it renews) and a **history of purchase
+  events** (event type, product, price, currency, cancellation reason) so Plus works correctly.
+- This data is kept until you delete your account. **When you delete your account**, the purchase data on our server is
+  deleted with it, and our server also asks RevenueCat to delete this account's customer data.
+  Apple and Google keep purchase records under their own policies.
+- **Deleting your account does not cancel your subscription.** The subscription is managed by the App Store or Google
+  Play, and the store keeps charging you until you cancel. Please cancel before deleting your account: on iPhone, open
+  Settings, tap your name, then "Subscriptions", or open https://apps.apple.com/account/subscriptions · on Android, open
+  Google Play, then "Payments & subscriptions", or open https://play.google.com/store/account/subscriptions.
+  The app reminds you of this, with a button to the store's subscription page, when you delete your account.
+- If a purchase event arrives after you deleted your account, it is kept without any link to an account (product,
+  price, currency and reason only).
+
 ## Addendum: systems not yet active
 
 **This part is not in effect.** The systems below are not in the current version of the app.
 We describe them in advance so you know what will change. When one goes live, we will move its text into the
 main policy and update the effective date.
-
-### Addendum A · Jumji Plus (not active)
-
-- Jumji Plus is a paid subscription. **Only accounts signed in with Google can buy it.**
-- **All payments go through Google Play.** We never see or store your card number or payment details.
-- We use **RevenueCat** (a company in the United States) to check subscription status.
-  RevenueCat receives your **Jumji account ID** and purchase information from Google Play, such as the plan,
-  purchase date, expiry date, price and currency, and renewal status.
-- Our server stores your **membership status** (plan, expiry, whether it renews) and a **history of purchase
-  events** (event type, product, price, currency, cancellation reason) so Plus works correctly.
-- This data is kept until you delete your account, and is deleted with it.
-  Deleting your account **does not cancel your Google Play subscription**; cancel it in Google Play first.
-  Before this system goes live, we will make account deletion also delete your data at RevenueCat. Google Play keeps
-  purchase records under Google's policy.
-- If a purchase event arrives after you deleted your account, it is kept without any link to an account (product,
-  price, currency and reason only).
 
 ### Addendum C · Human check (CAPTCHA) (not active)
 
